@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Služby | Ferkomotors Co.</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --yellow: #FDB927;
+      --purple: #4b1d78;
+      --black: #0B0B0B;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #111;
+      background: url('obrazek1.png') no-repeat center center fixed;
+      background-size: cover;
+
+      /* ✅ OPRAVA SCROLLU */
+      min-height: 100vh;
+      overflow-x: hidden;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+/* ===== MENU ===== */ header { position: fixed; top: 40px; left: 0; width: 100%; display: flex; justify-content: center; z-index: 30; } nav { display: flex; gap: 25px; flex-wrap: wrap; background: rgba(0,0,0,0.45); padding: 10px 25px; border-radius: 12px; backdrop-filter: blur(6px); transition: all 0.3s ease; } nav a { font-family: 'Russo One', sans-serif; text-transform: uppercase; font-size: 18px; color: #fff; padding: 10px 18px; transition: .3s; letter-spacing: 1px; text-decoration: none; } nav a:hover { background: rgba(255,255,255,0.2); } nav a.active { background: var(--yellow); color: var(--black); } /* ===== HAMBURGER ===== */ .menu-toggle { display: none; } .menu-btn { display: none; position: fixed; top: 30px; right: 30px; font-size: 28px; color: var(--yellow); background: #fff; padding: 8px 12px; border-radius: 8px; cursor: pointer; z-index: 40; box-shadow: 0 2px 8px rgba(0,0,0,0.3); transition: all 0.3s ease; } .menu-btn:hover { background: var(--yellow); color: var(--black); transform: scale(1.05); } /* ===== OBSAH ===== */ main { position: relative; z-index: 5; max-width: 1100px; margin-top: 160px; padding: 0 20px; } h1 { font-family: 'Russo One', sans-serif; font-size: 42px; color: var(--purple); background: #fff; display: inline-block; padding: 14px 40px; border-radius: 12px; border: 3px solid var(--purple); box-shadow: 0 4px 15px rgba(0,0,0,0.2); margin-bottom: 40px; } .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; justify-content: center; align-items: center; } .service { background: #fff; border-radius: 14px; padding: 25px; text-align: center; box-shadow: 0 6px 25px rgba(0,0,0,0.15); border: 2px solid rgba(0,0,0,0.05); transition: 0.3s; } .service:hover { transform: translateY(-5px); border-color: var(--yellow); box-shadow: 0 10px 30px rgba(0,0,0,0.25); } .service i { font-size: 40px; color: var(--purple); margin-bottom: 15px; } .service h3 { font-size: 22px; color: var(--purple); margin-bottom: 8px; font-family: 'Russo One', sans-serif; } .service p { color: #444; font-size: 15px; line-height: 1.5; } footer { display: none; } /* ===== RESPONSIVE ===== */ @media (max-width: 1024px) { body { height: auto; overflow: auto; padding-bottom: 60px; } main { margin-top: 140px; } h1 { font-size: 32px; padding: 12px 20px; margin-bottom: 30px; } .services { grid-template-columns: 1fr; gap: 20px; } .service { padding: 20px; } footer { display: block; background: rgba(0,0,0,0.85); color: #ccc; text-align: center; padding: 10px; font-size: 12px; } /* hamburger zobrazen */ .menu-btn { display: block; } nav { display: none; flex-direction: column; align-items: center; gap: 10px; padding: 15px; background: rgba(0,0,0,0.9); border-radius: 10px; position: fixed; top: 80px; right: 20px; opacity: 0; transform: translateY(-20px); transition: all 0.4s ease; } .menu-toggle:checked ~ header nav { display: flex; opacity: 1; transform: translateY(0); } nav a { font-size: 16px; padding: 10px 20px; } } </style> </head> <body> <!-- HAMBURGER TOGGLE --> <input type="checkbox" id="menu-toggle" class="menu-toggle"> <label for="menu-toggle" class="menu-btn"><i class="fa-solid fa-bars"></i></label> <!-- MENU --> <header> <nav> <a href="index.html">Úvod</a> <a href="sluzby.html" class="active">Služby</a> <a href="novinky.html">Novinky</a> <a href="kontakt.html">Kontakt</a> <a href="https://ferauto.rezervace.online/cs/">Objednat se</a> </nav> </header> <!-- OBSAH --> <main> <h1>Naše služby</h1> <div class="services"> <div class="service"> <h3>Mechanické opravy a servis</h3> <p>Opravy motoru, výměna oleje a filtrů, výměna rozvodového řemene, opravy spojky, opravy převodovky, opravy diferenciálu, opravy výfukového systému, opravy chladící soustavy.</p> </div> <div class="service"> <h3>Pneuservis</h3> <p>Přezutí pneu, vyvážení kol, oprava defektu, prodej pneu, uskladnění pneu.</p> </div> <div class="service"> <h3>Brzdový servis</h3> <p>Výměna brzdových destiček, výměna brzdových kotoučů, výměna bzrdové kapaliny, oprava brzdových třmenů, diagnostika ABS/ESP.</p> </div> <div class="service"> <h3>Elektro a diagnostika</h3> <p>Kompletní diagnostika vozidla, opravy elektroinstalace, výměna autobaterie, opravy startéru a alternátoru, aktualizace softwaru řídících jednotek, opravy světel a osvětlení.</p> </div> <div class="service"> <h3>Klimatizace</h3> <p>Plnění klimatizace, čištění a dezinfekce klimatizace, opravy kompresoru klimatizace, test těsnosti systému.</p> </div> <div class="service"> <h3>Karosářské práce</h3> <p>Opravy po nehodě, Lakýrnické práce, Opravy promáčklin, Výměna autoskel, Opravy plastových dílů.</p> </div> <div class="service"> <h3>Pravidelný servis a údržba</h3> <p>Servisní prohlídky, příprava na STK, Zajištění STK a emisí, Kontrola podvozku, kontrola kapalin, seřízení světel.</p> </div> <div class="service"> <h3>Speciální služby</h3> <p>Čip tuning, Montáž tažného zařízení, montáž zabezpečovacích systémů, montáž parkovacích senzorů, ruční mytí a detailing, dekarbonizace motoru.</p> </div> <div class="service"> <h3>Odtah a asistence</h3> <p>Odtah vozidla, nouzové startování, dovoz paliva, otevření zabouchnutého vozidla.</p> </div> </div> </main> </body> </html>
